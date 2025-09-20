@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">MyMovies</string>
+    <string name="search_hint">Buscar filmes</string>
+    <string name="watched_label">Já assisti</string>
+    <string name="want_to_watch_label">Quero assistir</string>
+    <string name="schedule_label">Agendar</string>
+
+    <string name="watched_label_short">Assistido</string>
+    <string name="want_to_watch_label_short">Quero ver</string>
+    <string name="schedule_label_short">Agendar</string>
+    <string name="schedule_label_done">Agendado</string>
+    <string name="scheduled_for">Agendado para %1$s</string>
+    <string name="remove_schedule">Remover agendamento</string>
+    <string name="mark_as_watched">Marcar como assistido</string>
+    <string name="mark_as_not_watched">Marcar como não assistido</string>
+    <string name="empty_state">Nenhum filme encontrado.</string>
+    <string name="overview_unavailable">Sinopse não disponível.</string>
+    <string name="rating_label">Avaliação: %1$s</string>
+    <string name="release_date_label">Lançamento: %1$s</string>
+    <string name="rating_label_simple">Nota %1$s</string>
+    <string name="release_date_label_simple">Lançamento %1$s</string>
+    <string name="calendar_not_found">Não há aplicativo de agenda disponível.</string>
+    <string name="schedule_dialog_title">Agendar "%1$s"</string>
+    <string name="schedule_dialog_confirm">Salvar</string>
+    <string name="schedule_dialog_cancel">Cancelar</string>
+    <string name="schedule_dialog_next">Continuar</string>
+    <string name="schedule_dialog_back">Voltar</string>
+    <string name="schedule_dialog_choose_date">Escolha a data e o horário do lembrete</string>
+    <string name="schedule_dialog_pick_time_title">Qual horário para %1$s?</string>
+    <string name="schedule_dialog_selection_preview">Lembrete configurado para %1$s</string>
+
+    <string name="poster_content_description">Poster do filme %1$s</string>
+    <string name="personal_title">Gerenciamento pessoal</string>
+    <string name="personal_overview_description">Acompanhe seus filmes, pendências e lembretes agendados em um só lugar.</string>
+    <string name="personal_watched_title">Já assistidos</string>
+    <string name="personal_empty_watched">Você ainda não marcou nada como assistido.</string>
+    <string name="personal_wishlist_title">Quero assistir</string>
+    <string name="personal_empty_wishlist">Nenhum filme salvo para ver depois.</string>
+    <string name="personal_schedule_title">Agendados</string>
+    <string name="personal_empty_schedule">Nenhum horário reservado.</string>
+    <string name="personal_summary_title">Seu painel pessoal</string>
+    <string name="personal_summary_description">Use o check para marcar os filmes já vistos e planeje os próximos passos.</string>
+    <string name="personal_summary_watched">Assistidos</string>
+    <string name="personal_summary_wishlist">Quero ver</string>
+    <string name="personal_summary_scheduled">Agendados</string>
+    <string name="schedule_hint_after_wishlist">Marque "Quero ver" para liberar o agendamento.</string>
+    <string name="schedule_hint_ready">Toque em Agendar para definir um lembrete.</string>
+    <string name="detail_error_generic">Não deu para carregar o filme agora.</string>
+    <string name="detail_try_again">Tentar de novo</string>
+    <string name="detail_rating_label">Nota %.1f</string>
+    <string name="detail_director">Direção: %1$s</string>
+    <string name="detail_cast_title">Elenco</string>
+    <string name="detail_similar_title">Parecidos</string>
+    <string name="bottom_home">Catálogo</string>
+    <string name="bottom_personal">Meus filmes</string>
+    <string name="back">Voltar</string>
+</resources>
+
